@@ -1,0 +1,12 @@
+{
+    "name": "juaniquillo/laravel-herd-dist-folder-driver",
+    "description": "Laravel Herd's Driver for using a ./dist folder as public",
+    "authors": [
+        {
+            "name": "Juaniquillo",
+            "email": "juaniquillo@gmail.com"
+        }
+    ],
+    "license": "MIT",
+    "require": {}
+}
